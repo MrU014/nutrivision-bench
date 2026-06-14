@@ -1,0 +1,8 @@
+# Core (dataset generation + scoring) — standard library + Pillow
+Pillow>=10.0
+
+# OCR baseline (Python fallback path; the primary path uses the browser engine via Node)
+rapidocr-onnxruntime>=1.3 ; python_version < "3.13"
+
+# Frontier API baselines use only the standard library (urllib) — no SDK needed.
+# Set GEMINI_API_KEY / OPENAI_API_KEY in your environment to enable them.

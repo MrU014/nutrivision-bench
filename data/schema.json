@@ -1,0 +1,13 @@
+{
+  "name": "nutrivision-label-v1",
+  "description": "Structured target for nutrition-facts panel extraction. Numeric fields are scored with a tolerance to fairly handle OCR/model rounding.",
+  "fields": [
+    { "key": "serving_size",  "type": "string", "unit": null },
+    { "key": "calories",      "type": "number", "unit": "kcal", "tol": 5 },
+    { "key": "total_fat_g",   "type": "number", "unit": "g",    "tol": 0.5 },
+    { "key": "total_carbs_g", "type": "number", "unit": "g",    "tol": 0.5 },
+    { "key": "sugars_g",      "type": "number", "unit": "g",    "tol": 0.5 },
+    { "key": "protein_g",     "type": "number", "unit": "g",    "tol": 0.5 },
+    { "key": "sodium_mg",     "type": "number", "unit": "mg",   "tol": 5 }
+  ]
+}

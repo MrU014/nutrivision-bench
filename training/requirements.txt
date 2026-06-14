@@ -1,0 +1,12 @@
+# QLoRA VLM fine-tuning stack. VLM training libs move fast — these are known-good
+# starting pins; bump if a newer combo works for your base model.
+torch>=2.3
+transformers>=4.45
+trl>=0.11
+peft>=0.13
+accelerate>=0.34
+bitsandbytes>=0.43
+datasets>=2.20
+pillow>=10.0
+qwen-vl-utils>=0.0.8   # helps with Qwen2-VL image handling
+wandb                  # optional: experiment tracking

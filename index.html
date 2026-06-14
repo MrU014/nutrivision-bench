@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriVision Bench — on-device nutrition-label understanding, benchmarked</title>
+  <meta name="description" content="A fine-tuned, on-device vision pipeline for nutrition-label extraction, benchmarked against frontier APIs on accuracy, latency, and cost." />
+  <meta name="color-scheme" content="dark" />
+
+  <!-- Open Graph (so the resume link looks good when shared) -->
+  <meta property="og:title" content="NutriVision Bench" />
+  <meta property="og:description" content="On-device nutrition-label extraction, benchmarked against frontier APIs on accuracy, p95 latency, and cost-per-inference." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍱</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">◆</span>
+        <span class="brand-name">NutriVision<span class="dim">Bench</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#demo">Live demo</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#method">Method</a>
+        <a class="nav-cta" href="https://github.com/MrU014/nutrivision-bench" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <span class="eyebrow">Vision · On-device inference · Eval-driven</span>
+        <h1>Nutrition labels in,<br /><span class="grad">structured data out.</span></h1>
+        <p class="lede">
+          A vision pipeline that reads a nutrition-facts panel and returns clean JSON —
+          calories, macros, serving size — running <strong>entirely on your device</strong>,
+          at <strong>zero inference cost</strong>. Then benchmarked head-to-head against
+          frontier APIs on accuracy, <span class="mono">p95</span> latency, and cost-per-inference.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#demo">Try it on a real label →</a>
+          <a class="btn btn-ghost" href="#leaderboard">See the benchmark</a>
+        </div>
+        <ul class="hero-stats" id="heroStats">
+          <li><span class="stat-num" data-stat="systems">5</span><span class="stat-label">systems benchmarked</span></li>
+          <li><span class="stat-num" data-stat="gold">—</span><span class="stat-label">gold examples</span></li>
+          <li><span class="stat-num" data-stat="cost">$0.00</span><span class="stat-label">on-device cost</span></li>
+        </ul>
+      </div>
+      <div class="hero-panel">
+        <div class="terminal">
+          <div class="terminal-bar"><i></i><i></i><i></i><span>nutrivision · extract</span></div>
+          <pre class="terminal-body"><code>$ nutrivision extract label.jpg --on-device
+
+<span class="c-dim">[ocr]</span>  decoding panel ......... <span class="c-ok">done</span> <span class="c-dim">412ms</span>
+<span class="c-dim">[parse]</span> mapping → schema ...... <span class="c-ok">done</span>
+
+{
+  <span class="c-key">"serving_size"</span>: <span class="c-str">"30 g"</span>,
+  <span class="c-key">"calories"</span>: <span class="c-num">140</span>,
+  <span class="c-key">"protein_g"</span>: <span class="c-num">5</span>,
+  <span class="c-key">"total_fat_g"</span>: <span class="c-num">8</span>,
+  <span class="c-key">"total_carbs_g"</span>: <span class="c-num">15</span>,
+  <span class="c-key">"sugars_g"</span>: <span class="c-num">2</span>,
+  <span class="c-key">"sodium_mg"</span>: <span class="c-num">160</span>
+}
+
+<span class="c-dim">cost</span>  $0.00   <span class="c-dim">·</span>   <span class="c-dim">device</span>  local</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LIVE DEMO ===================== -->
+    <section id="demo" class="section wrap">
+      <div class="section-head">
+        <h2><span class="sec-idx">01</span> Live extractor</h2>
+        <p>Runs in <em>your</em> browser. No image leaves your device. First run downloads the OCR engine (~few MB) from a CDN, then it's cached.</p>
+      </div>
+
+      <div class="demo-grid">
+        <!-- input -->
+        <div class="card drop-card" id="dropZone">
+          <input type="file" id="fileInput" accept="image/*" hidden />
+          <div class="drop-inner" id="dropInner">
+            <div class="drop-icon">⤓</div>
+            <p class="drop-title">Drop a nutrition label here</p>
+            <p class="drop-sub">or <button class="link-btn" id="browseBtn" type="button">browse a file</button></p>
+            <div class="samples">
+              <span class="samples-label">No label handy? Try a sample:</span>
+              <div class="sample-row" id="sampleRow"><!-- injected --></div>
+            </div>
+          </div>
+          <div class="preview-wrap" id="previewWrap" hidden>
+            <img id="previewImg" alt="selected nutrition label" />
+            <button class="chip-btn" id="resetBtn" type="button">✕ clear</button>
+          </div>
+        </div>
+
+        <!-- output -->
+        <div class="card out-card">
+          <div class="out-controls">
+            <div class="engine-toggle" role="tablist" aria-label="inference engine">
+              <button class="seg active" id="engOcr" role="tab" aria-selected="true">On-device OCR</button>
+              <button class="seg" id="engApi" role="tab" aria-selected="false" title="Compare against a frontier model using your own API key">Frontier API <span class="seg-tag">BYO key</span></button>
+            </div>
+            <button class="btn btn-primary btn-run" id="runBtn" disabled>Extract</button>
+          </div>
+
+          <div class="api-key-row" id="apiKeyRow" hidden>
+            <select id="apiProvider">
+              <option value="gemini">Google Gemini</option>
+              <option value="openai">OpenAI</option>
+            </select>
+            <input type="password" id="apiKey" placeholder="paste API key — used only in this browser, never stored" autocomplete="off" />
+          </div>
+
+          <div class="status-line" id="statusLine">
+            <span class="status-dot idle" id="statusDot"></span>
+            <span id="statusText">Pick a label to begin.</span>
+          </div>
+
+          <div class="progress" id="progress" hidden><div class="progress-bar" id="progressBar"></div></div>
+
+          <div class="result" id="result" hidden>
+            <div class="result-metrics">
+              <div class="metric"><span class="metric-val" id="mLatency">—</span><span class="metric-key">latency</span></div>
+              <div class="metric"><span class="metric-val" id="mCost">—</span><span class="metric-key">cost</span></div>
+              <div class="metric"><span class="metric-val" id="mConf">—</span><span class="metric-key">field coverage</span></div>
+              <div class="metric"><span class="metric-val" id="mDevice">—</span><span class="metric-key">runs on</span></div>
+            </div>
+            <div class="result-fields" id="resultFields"><!-- injected --></div>
+            <details class="raw">
+              <summary>Raw JSON</summary>
+              <pre><code id="rawJson"></code></pre>
+            </details>
+            <details class="raw">
+              <summary>OCR text (what the parser saw)</summary>
+              <pre><code id="rawText"></code></pre>
+            </details>
+          </div>
+
+          <div class="empty-state" id="emptyState">
+            <p>Structured output will appear here.</p>
+          </div>
+        </div>
+      </div>
+      <p class="demo-foot">
+        The deployed on-device path is a Tesseract.js OCR + deterministic parser — the same engine the benchmark scores.
+        The <strong>fine-tuned VLM</strong> path lives in <a href="https://github.com/MrU014/nutrivision-bench/tree/main/training" target="_blank" rel="noopener">/training</a>:
+        train it, export to ONNX, and drop it in to replace the baseline.
+      </p>
+    </section>
+
+    <!-- ===================== LEADERBOARD ===================== -->
+    <section id="leaderboard" class="section wrap">
+      <div class="section-head">
+        <h2><span class="sec-idx">02</span> Benchmark leaderboard</h2>
+        <p>Every number below is produced by <code>eval/run_eval.py</code> against a held-out gold set — no hand-typed results. <span id="lbMeta" class="lb-meta"></span></p>
+      </div>
+
+      <div class="card table-card">
+        <table class="lb" id="lbTable">
+          <thead>
+            <tr>
+              <th>System</th>
+              <th>Where it runs</th>
+              <th class="num">Field accuracy</th>
+              <th class="num">Exact match</th>
+              <th class="num">p95 latency</th>
+              <th class="num">Cost / 1k</th>
+            </tr>
+          </thead>
+          <tbody id="lbBody">
+            <tr><td colspan="6" class="lb-loading">Loading results…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lb-note" id="lbNote"></p>
+    </section>
+
+    <!-- ===================== METHOD ===================== -->
+    <section id="method" class="section wrap">
+      <div class="section-head">
+        <h2><span class="sec-idx">03</span> How it's built</h2>
+        <p>The whole point of this project is the engineering around the model — not the model alone.</p>
+      </div>
+      <div class="pipeline">
+        <div class="pipe-step"><span class="pipe-n">1</span><h3>Dataset &amp; gold labels</h3><p>A schema-validated, leakage-free gold set with structured ground truth. A synthetic generator (<code>data/generate_synthetic.py</code>) renders augmented labels so the pipeline is reproducible today; swap in real photos for headline numbers.</p></div>
+        <div class="pipe-step"><span class="pipe-n">2</span><h3>Eval harness</h3><p>One command scores every system on field-level accuracy, exact match, <span class="mono">p50/p95</span> latency and cost-per-1k, with a failure-mode breakdown. Results are written to JSON and rendered above.</p></div>
+        <div class="pipe-step"><span class="pipe-n">3</span><h3>Fine-tune a small VLM</h3><p>QLoRA fine-tune of a 2B-class vision-language model (Qwen2-VL / Moondream / SmolVLM), tracked end-to-end. Goal: match frontier accuracy at a fraction of the cost.</p></div>
+        <div class="pipe-step"><span class="pipe-n">4</span><h3>Quantize &amp; ship on-device</h3><p>4-bit quantization + ONNX/WebGPU export so it runs in the browser at zero marginal cost — the exact thing demoed above.</p></div>
+      </div>
+      <div class="method-cta">
+        <a class="btn btn-primary" href="https://github.com/MrU014/nutrivision-bench" target="_blank" rel="noopener">Read the full writeup on GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Built by Anas · <a href="https://github.com/MrU014/nutrivision-bench" target="_blank" rel="noopener">source</a></span>
+      <span class="dim">On-device · eval-driven · no fabricated numbers</span>
+    </div>
+  </footer>
+
+  <!-- Tesseract.js (on-device OCR) -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="js/schema.js"></script>
+  <script src="js/parser.js"></script>
+  <script src="js/ocr.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

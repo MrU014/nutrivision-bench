@@ -1,0 +1,27 @@
+{
+  "ocr": {
+    "aggregate": {
+      "field_accuracy": 0.6804,
+      "exact_match": 0.1,
+      "p50_latency_ms": 377.8,
+      "p95_latency_ms": 537.1,
+      "cost_per_1k_usd": 0.0,
+      "failure_rate_by_field": {
+        "serving_size": 0.775,
+        "calories": 0.2,
+        "total_fat_g": 0.287,
+        "total_carbs_g": 0.075,
+        "sugars_g": 0.125,
+        "protein_g": 0.637,
+        "sodium_mg": 0.138
+      },
+      "n": 80
+    },
+    "meta": {
+      "id": "ocr",
+      "name": "Tesseract.js OCR + parser",
+      "location": "browser/device",
+      "cost_per_call_usd": 0.0
+    }
+  }
+}
