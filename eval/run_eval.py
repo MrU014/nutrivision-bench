@@ -79,22 +79,23 @@ def main():
 
         if scored == 0:
             print(f"  → no predictions (system skipped). Row will show as pending.")
-            leaderboard.append({**meta, "field_accuracy": None, "exact_match": None,
+            leaderboard.append({**meta, "precision": None, "recall": None, "f1": None,
+                                "macro_f1": None, "exact_match": None, "field_accuracy": None,
                                 "p50_latency_ms": None, "p95_latency_ms": None,
                                 "cost_per_1k_usd": None, "n": 0})
             continue
 
         agg = aggregate(per_example, lats, meta.get("cost_per_call_usd"))
         row = {**meta, **{k: agg[k] for k in
-               ("field_accuracy", "exact_match", "p50_latency_ms", "p95_latency_ms", "cost_per_1k_usd", "n")}}
+               ("precision", "recall", "f1", "macro_f1", "exact_match", "field_accuracy",
+                "p50_latency_ms", "p95_latency_ms", "cost_per_1k_usd", "per_field", "n")}}
         leaderboard.append(row)
         detail[sid] = {"aggregate": agg, "meta": meta}
-        print(f"  field_acc={agg['field_accuracy']*100:.1f}%  exact={agg['exact_match']*100:.1f}%  "
-              f"p95={agg['p95_latency_ms']}ms  cost/1k=${agg['cost_per_1k_usd'] if agg['cost_per_1k_usd'] is not None else '—'}  (n={scored})")
-        worst = sorted(((k, v) for k, v in agg["failure_rate_by_field"].items() if v),
-                       key=lambda kv: -kv[1])[:3]
-        if worst:
-            print("  hardest fields: " + ", ".join(f"{k} {v*100:.0f}% miss" for k, v in worst))
+        print(f"  F1={agg['f1']*100:.1f}%  precision={agg['precision']*100:.1f}%  recall={agg['recall']*100:.1f}%  "
+              f"macro-F1={agg['macro_f1']*100:.1f}%  exact={agg['exact_match']*100:.1f}%")
+        print(f"  p95={agg['p95_latency_ms']}ms  cost/1k=${agg['cost_per_1k_usd'] if agg['cost_per_1k_usd'] is not None else '—'}  (n={scored})")
+        worst = sorted(agg["per_field"].items(), key=lambda kv: kv[1]["f1"])[:3]
+        print("  weakest fields (F1): " + ", ".join(f"{k} {v['f1']*100:.0f}%" for k, v in worst))
 
     results = {
         "meta": {

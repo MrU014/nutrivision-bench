@@ -27,34 +27,15 @@
     return workerPromise;
   }
 
-  // Upscale ~2x before OCR — Tesseract is much more accurate near ~300dpi,
-  // and it makes unit glyphs ("g"/"mg") legible instead of digit-like.
-  function upscale(dataUrl, factor) {
-    return new Promise((resolve) => {
-      const img = new Image();
-      img.onload = () => {
-        const c = document.createElement("canvas");
-        c.width = img.width * factor;
-        c.height = img.height * factor;
-        const ctx = c.getContext("2d");
-        ctx.fillStyle = "#fff";
-        ctx.fillRect(0, 0, c.width, c.height);
-        ctx.drawImage(img, 0, 0, c.width, c.height);
-        resolve(c.toDataURL("image/png"));
-      };
-      img.onerror = () => resolve(dataUrl);
-      img.src = dataUrl;
-    });
-  }
-
-  // Returns { text, ms }
+  // Returns { text, ms }. Preprocessing (upscale + adaptive binarization) is
+  // included in the timing, since it's part of the real on-device pipeline.
   async function recognize(imageSource, onProgress) {
     const worker = await getWorker(onProgress);
-    let src = imageSource;
-    if (typeof imageSource === "string" && imageSource.startsWith("data:")) {
-      src = await upscale(imageSource, 2);
-    }
     const t0 = performance.now();
+    let src = imageSource;
+    if (typeof imageSource === "string" && imageSource.startsWith("data:") && global.NVPreprocess) {
+      src = await global.NVPreprocess.binarize(imageSource, 2);
+    }
     const { data } = await worker.recognize(src);
     const ms = performance.now() - t0;
     return { text: data.text || "", ms };

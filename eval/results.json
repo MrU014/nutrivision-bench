@@ -1,7 +1,7 @@
 {
   "meta": {
     "dataset": "data/gold (synthetic, augmented)",
-    "n_examples": 80,
+    "n_examples": 150,
     "generated_at": "2026-06-15",
     "note": "Synthetic, augmented labels make this reproducible from a clean checkout. Swap in hand-labeled real photographs for headline numbers \u2014 the schema and harness are identical."
   },
@@ -11,12 +11,60 @@
       "name": "Tesseract.js OCR + parser",
       "location": "browser/device",
       "cost_per_call_usd": 0.0,
-      "field_accuracy": 0.6804,
-      "exact_match": 0.1,
-      "p50_latency_ms": 377.8,
-      "p95_latency_ms": 537.1,
+      "precision": 0.9299,
+      "recall": 0.8848,
+      "f1": 0.9068,
+      "macro_f1": 0.9068,
+      "exact_match": 0.5,
+      "field_accuracy": 0.8848,
+      "p50_latency_ms": 937,
+      "p95_latency_ms": 1353.1,
       "cost_per_1k_usd": 0.0,
-      "n": 80
+      "per_field": {
+        "serving_size": {
+          "precision": 0.7133,
+          "recall": 0.7133,
+          "f1": 0.7133,
+          "support": 150
+        },
+        "calories": {
+          "precision": 0.953,
+          "recall": 0.9467,
+          "f1": 0.9498,
+          "support": 150
+        },
+        "total_fat_g": {
+          "precision": 0.9589,
+          "recall": 0.9333,
+          "f1": 0.9459,
+          "support": 150
+        },
+        "total_carbs_g": {
+          "precision": 0.9574,
+          "recall": 0.9,
+          "f1": 0.9278,
+          "support": 150
+        },
+        "sugars_g": {
+          "precision": 0.9675,
+          "recall": 0.7933,
+          "f1": 0.8718,
+          "support": 150
+        },
+        "protein_g": {
+          "precision": 0.986,
+          "recall": 0.94,
+          "f1": 0.9625,
+          "support": 150
+        },
+        "sodium_mg": {
+          "precision": 0.9864,
+          "recall": 0.9667,
+          "f1": 0.9764,
+          "support": 150
+        }
+      },
+      "n": 150
     }
   ]
 }

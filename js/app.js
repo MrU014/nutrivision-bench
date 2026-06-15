@@ -206,7 +206,7 @@
       const data = await r.json();
       renderLeaderboard(data);
     } catch {
-      body.innerHTML = `<tr><td colspan="6" class="lb-loading">No <code>eval/results.json</code> yet — run <code>python eval/run_eval.py</code> to populate this table.</td></tr>`;
+      body.innerHTML = `<tr><td colspan="8" class="lb-loading">No <code>eval/results.json</code> yet — run <code>python eval/run_eval.py</code> to populate this table.</td></tr>`;
     }
   }
 
@@ -214,11 +214,15 @@
   function fmtMs(x)  { return (x == null) ? '<span class="pending">pending</span>' : (x < 1000 ? Math.round(x) + "ms" : (x/1000).toFixed(2) + "s"); }
   function fmtCost(x){ return (x == null) ? '<span class="pending">pending</span>' : (x === 0 ? "$0.00" : "$" + x.toFixed(2)); }
 
+  const FIELD_LABELS = {
+    serving_size: "Serving size", calories: "Calories", total_fat_g: "Total fat",
+    total_carbs_g: "Total carbs", sugars_g: "Sugars", protein_g: "Protein", sodium_mg: "Sodium",
+  };
+
   function renderLeaderboard(data) {
     const rows = data.systems || [];
-    // best (max) field accuracy among non-null for highlighting
-    const accs = rows.map(r => r.field_accuracy).filter(v => v != null);
-    const bestAcc = accs.length ? Math.max(...accs) : null;
+    const f1s = rows.map(r => r.f1).filter(v => v != null);
+    const bestF1 = f1s.length ? Math.max(...f1s) : null;
 
     const body = $("#lbBody");
     body.innerHTML = "";
@@ -226,11 +230,13 @@
       const color = SYS_COLORS[s.id] || "#9aa1b2";
       const isDevice = s.location && /device|browser|local/i.test(s.location);
       const tr = document.createElement("tr");
-      const accCls = (s.field_accuracy != null && s.field_accuracy === bestAcc) ? "best" : "";
+      const f1Cls = (s.f1 != null && s.f1 === bestF1) ? "best" : "";
       tr.innerHTML = `
         <td><span class="sys-name"><span class="sys-dot" style="background:${color}"></span>${s.name}</span></td>
         <td><span class="badge ${isDevice ? "device" : "cloud"}">${s.location || "—"}</span></td>
-        <td class="num ${accCls}">${fmtPct(s.field_accuracy)}</td>
+        <td class="num">${fmtPct(s.precision)}</td>
+        <td class="num">${fmtPct(s.recall)}</td>
+        <td class="num ${f1Cls}">${fmtPct(s.f1)}</td>
         <td class="num">${fmtPct(s.exact_match)}</td>
         <td class="num">${fmtMs(s.p95_latency_ms)}</td>
         <td class="num">${fmtCost(s.cost_per_1k_usd)}</td>`;
@@ -244,8 +250,35 @@
       if (g) {
         const gs = g.querySelector('[data-stat="gold"]'); if (gs && data.meta.n_examples) gs.textContent = data.meta.n_examples;
         const ss = g.querySelector('[data-stat="systems"]'); if (ss) ss.textContent = rows.length || 5;
+        // headline F1 in hero
+        const best = rows.find(r => r.f1 === bestF1);
+        const fs = g.querySelector('[data-stat="f1"]'); if (fs && best) fs.textContent = (best.f1 * 100).toFixed(0) + "%";
       }
     }
+
+    // per-field F1 breakdown for the best on-device system with data
+    const sys = rows.find(r => r.per_field) || null;
+    if (sys && sys.per_field) renderBreakdown(sys);
+  }
+
+  function renderBreakdown(sys) {
+    const wrap = $("#breakdown");
+    wrap.hidden = false;
+    $("#bdSys").textContent = "· " + sys.name;
+    $("#bdMacro").textContent = sys.macro_f1 != null ? (sys.macro_f1 * 100).toFixed(1) + "%" : "—";
+    const bars = $("#bdBars");
+    bars.innerHTML = "";
+    Object.entries(sys.per_field).forEach(([k, m]) => {
+      const f1 = (m.f1 || 0) * 100;
+      const hue = 150 * (m.f1 || 0); // red→green by F1
+      const row = document.createElement("div");
+      row.className = "bar-row";
+      row.innerHTML = `
+        <span class="bar-label">${FIELD_LABELS[k] || k}</span>
+        <span class="bar-track"><span class="bar-fill" style="width:${f1.toFixed(0)}%;background:hsl(${hue},70%,55%)"></span></span>
+        <span class="bar-val">${f1.toFixed(0)}%</span>`;
+      bars.appendChild(row);
+    });
   }
 
   // ---------- init ----------

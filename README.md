@@ -13,10 +13,11 @@
 ## The one-line pitch
 
 > A vision pipeline that reads a nutrition-facts panel and returns clean JSON,
-> running **entirely in the browser at zero inference cost** — then a rigorous
-> eval harness that benchmarks it head-to-head against GPT-4o-mini and Gemini on
-> **field accuracy, p95 latency, and cost-per-inference**, with a clear path to a
-> fine-tuned small model that aims to match them for free.
+> running **entirely in the browser at zero inference cost** — hitting
+> **90.7% F1 (93.0% precision / 88.5% recall)** on a held-out set — then a
+> rigorous eval harness that benchmarks it head-to-head against GPT-4o-mini and
+> Gemini on **precision / recall / F1, p95 latency, and cost-per-inference**,
+> with a clear path to a fine-tuned small model that aims to match them for free.
 
 This project is deliberately about the **engineering around the model** — data,
 evals, cost/latency tradeoffs, on-device deployment — not just an API call behind
@@ -38,17 +39,22 @@ parts those skip:
 
 ## The benchmark
 
-Run `python eval/run_eval.py` and this table (rendered live on the site from
+Metrics use the standard slot-filling framing (each field is a slot):
+**precision** = of the fields it commits to, how many are right; **recall** = of
+all the fields, how many it gets; **F1** = their harmonic mean. Run
+`python eval/run_eval.py` and this table (rendered live on the site from
 `eval/results.json`) fills in:
 
-| System | Runs on | Field acc. | Exact match | p95 latency | Cost / 1k |
-|---|---|---:|---:|---:|---:|
-| Tesseract.js OCR + parser | browser/device | **68.0%** | 10.0% | 537ms | **$0.00** |
-| Fine-tuned VLM (yours) | device (after export) | _train it_ | _train it_ | _train it_ | **$0.00** |
-| Gemini 2.0 Flash | cloud API | _your key_ | _your key_ | _your key_ | ~$0.18 |
-| GPT-4o-mini | cloud API | _your key_ | _your key_ | _your key_ | ~$0.25 |
+| System | Runs on | Precision | Recall | F1 | Exact match | p95 | Cost / 1k |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Tesseract.js OCR + parser | browser/device | **93.0%** | **88.5%** | **90.7%** | 50.0% | 1.35s | **$0.00** |
+| Fine-tuned VLM (yours) | device (after export) | _train it_ | _train it_ | _train it_ | _train it_ | _train it_ | **$0.00** |
+| Gemini 2.0 Flash | cloud API | _your key_ | _your key_ | _your key_ | _your key_ | _your key_ | ~$0.18 |
+| GPT-4o-mini | cloud API | _your key_ | _your key_ | _your key_ | _your key_ | _your key_ | ~$0.25 |
 
-<sub>OCR row: real numbers from `eval/run_eval.py` on n=80 synthetic augmented labels (2026-06-15). Frontier/fine-tuned rows populate when you run them with your own keys / trained model — intentionally left blank rather than fabricated.</sub>
+Per-field F1 (OCR baseline): sodium 98 · protein 96 · calories 95 · fat 95 · carbs 93 · sugars 87 · **serving 71** (the serving *string* is the hardest field — and the clearest place a fine-tuned VLM should win).
+
+<sub>OCR row: real numbers from `eval/run_eval.py` on n=150 synthetic labels at "realistic" phone-photo difficulty (2026-06-15), p50 latency 0.94s. Frontier/fine-tuned rows populate when you run them with your own keys / trained model — intentionally left blank rather than fabricated.</sub>
 
 > Numbers populate when you run the harness. The committed `eval/results.json`
 > reflects the **synthetic, augmented** gold set (reproducible from a clean

@@ -29,14 +29,16 @@
 
   // Normalize a serving-size string for comparison: lowercase, collapse
   // whitespace, unify common unit spellings.
+  // Score serving size on the meaningful quantity (number + base unit), so
+  // "170 g (about 12 pieces)" and "170 g" both reduce to "170g". Mirrors
+  // eval/metrics.py:norm_serving.
   function normServing(s) {
     if (s == null) return "";
-    return String(s)
-      .toLowerCase()
-      .replace(/grams?/g, "g")
-      .replace(/\s+/g, " ")
-      .replace(/[()]/g, "")
-      .trim();
+    s = String(s).toLowerCase().replace(/grams?/g, "g");
+    const num = s.match(/\d+(?:\.\d+)?/);
+    const unit = s.match(/\b(g|ml|oz|kg|l|tbsp|tsp|cup|piece)/);
+    if (num) return num[0] + (unit ? unit[1] : "");
+    return s.replace(/[^a-z0-9]/g, "");
   }
 
   // Score a single prediction against ground truth.

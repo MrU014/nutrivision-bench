@@ -1,80 +1,150 @@
-{"image": "images/label_0000.png", "truth": {"serving_size": "30 g", "calories": 175, "total_fat_g": 6.7, "total_carbs_g": 49.0, "sugars_g": 17.0, "protein_g": 22.1, "sodium_mg": 695}}
-{"image": "images/label_0001.png", "truth": {"serving_size": "170 g (about 12 pieces)", "calories": 395, "total_fat_g": 8.3, "total_carbs_g": 16.0, "sugars_g": 14.0, "protein_g": 26.1, "sodium_mg": 200}}
-{"image": "images/label_0002.png", "truth": {"serving_size": "100 g", "calories": 405, "total_fat_g": 7.9, "total_carbs_g": 24.0, "sugars_g": 11.0, "protein_g": 1.3, "sodium_mg": 585}}
-{"image": "images/label_0003.png", "truth": {"serving_size": "45 g", "calories": 510, "total_fat_g": 8.7, "total_carbs_g": 4.0, "sugars_g": 1.0, "protein_g": 2.4, "sodium_mg": 295}}
-{"image": "images/label_0004.png", "truth": {"serving_size": "55 g", "calories": 125, "total_fat_g": 16.0, "total_carbs_g": 40.0, "sugars_g": 40.0, "protein_g": 7.3, "sodium_mg": 590}}
-{"image": "images/label_0005.png", "truth": {"serving_size": "28 ml", "calories": 60, "total_fat_g": 6.3, "total_carbs_g": 27.0, "sugars_g": 8.0, "protein_g": 28.3, "sodium_mg": 400}}
-{"image": "images/label_0006.png", "truth": {"serving_size": "55 g (1 cup)", "calories": 390, "total_fat_g": 12.0, "total_carbs_g": 29.0, "sugars_g": 28.0, "protein_g": 6.6, "sodium_mg": 175}}
-{"image": "images/label_0007.png", "truth": {"serving_size": "240 g", "calories": 400, "total_fat_g": 29.9, "total_carbs_g": 26.0, "sugars_g": 12.0, "protein_g": 15.9, "sodium_mg": 10}}
-{"image": "images/label_0008.png", "truth": {"serving_size": "55 g (about 12 pieces)", "calories": 20, "total_fat_g": 28.6, "total_carbs_g": 12.0, "sugars_g": 7.0, "protein_g": 26.3, "sodium_mg": 335}}
-{"image": "images/label_0009.png", "truth": {"serving_size": "40 ml", "calories": 365, "total_fat_g": 28.6, "total_carbs_g": 50.0, "sugars_g": 10.0, "protein_g": 27.7, "sodium_mg": 0}}
-{"image": "images/label_0010.png", "truth": {"serving_size": "55 g", "calories": 580, "total_fat_g": 17.0, "total_carbs_g": 5.0, "sugars_g": 1.0, "protein_g": 2.4, "sodium_mg": 620}}
-{"image": "images/label_0011.png", "truth": {"serving_size": "240 g (about 12 pieces)", "calories": 475, "total_fat_g": 9.4, "total_carbs_g": 15.0, "sugars_g": 6.0, "protein_g": 29.9, "sodium_mg": 475}}
-{"image": "images/label_0012.png", "truth": {"serving_size": "45 g", "calories": 420, "total_fat_g": 1.8, "total_carbs_g": 6.0, "sugars_g": 5.0, "protein_g": 2.0, "sodium_mg": 40}}
-{"image": "images/label_0013.png", "truth": {"serving_size": "240 g (1 cup)", "calories": 520, "total_fat_g": 14.2, "total_carbs_g": 32.0, "sugars_g": 15.0, "protein_g": 12.2, "sodium_mg": 120}}
-{"image": "images/label_0014.png", "truth": {"serving_size": "30 g", "calories": 235, "total_fat_g": 24.0, "total_carbs_g": 27.0, "sugars_g": 23.0, "protein_g": 3.3, "sodium_mg": 245}}
-{"image": "images/label_0015.png", "truth": {"serving_size": "170 g", "calories": 365, "total_fat_g": 25.1, "total_carbs_g": 5.0, "sugars_g": 5.0, "protein_g": 29.1, "sodium_mg": 300}}
-{"image": "images/label_0016.png", "truth": {"serving_size": "28 g (about 12 pieces)", "calories": 200, "total_fat_g": 12.7, "total_carbs_g": 18.0, "sugars_g": 14.0, "protein_g": 28.7, "sodium_mg": 620}}
-{"image": "images/label_0017.png", "truth": {"serving_size": "240 g (about 12 pieces)", "calories": 120, "total_fat_g": 1.7, "total_carbs_g": 34.0, "sugars_g": 33.0, "protein_g": 15.2, "sodium_mg": 235}}
-{"image": "images/label_0018.png", "truth": {"serving_size": "240 g (1 cup)", "calories": 70, "total_fat_g": 12.6, "total_carbs_g": 4.0, "sugars_g": 4.0, "protein_g": 17.5, "sodium_mg": 665}}
-{"image": "images/label_0019.png", "truth": {"serving_size": "60 g", "calories": 415, "total_fat_g": 30.0, "total_carbs_g": 2.0, "sugars_g": 1.0, "protein_g": 29.9, "sodium_mg": 90}}
-{"image": "images/label_0020.png", "truth": {"serving_size": "60 ml", "calories": 550, "total_fat_g": 16.3, "total_carbs_g": 12.0, "sugars_g": 7.0, "protein_g": 9.1, "sodium_mg": 675}}
-{"image": "images/label_0021.png", "truth": {"serving_size": "30 g (1 cup)", "calories": 200, "total_fat_g": 18.1, "total_carbs_g": 11.0, "sugars_g": 4.0, "protein_g": 21.5, "sodium_mg": 260}}
-{"image": "images/label_0022.png", "truth": {"serving_size": "100 ml", "calories": 230, "total_fat_g": 23.1, "total_carbs_g": 4.0, "sugars_g": 0.0, "protein_g": 19.1, "sodium_mg": 335}}
-{"image": "images/label_0023.png", "truth": {"serving_size": "40 g (1 cup)", "calories": 390, "total_fat_g": 16.6, "total_carbs_g": 4.0, "sugars_g": 2.0, "protein_g": 12.9, "sodium_mg": 50}}
-{"image": "images/label_0024.png", "truth": {"serving_size": "100 g (1 cup)", "calories": 170, "total_fat_g": 25.9, "total_carbs_g": 49.0, "sugars_g": 9.0, "protein_g": 29.3, "sodium_mg": 225}}
-{"image": "images/label_0025.png", "truth": {"serving_size": "45 ml", "calories": 465, "total_fat_g": 3.2, "total_carbs_g": 12.0, "sugars_g": 12.0, "protein_g": 26.2, "sodium_mg": 600}}
-{"image": "images/label_0026.png", "truth": {"serving_size": "45 g (about 12 pieces)", "calories": 570, "total_fat_g": 2.1, "total_carbs_g": 23.0, "sugars_g": 8.0, "protein_g": 23.2, "sodium_mg": 445}}
-{"image": "images/label_0027.png", "truth": {"serving_size": "240 ml", "calories": 400, "total_fat_g": 13.0, "total_carbs_g": 4.0, "sugars_g": 0.0, "protein_g": 21.9, "sodium_mg": 400}}
-{"image": "images/label_0028.png", "truth": {"serving_size": "170 g (1 cup)", "calories": 145, "total_fat_g": 10.9, "total_carbs_g": 45.0, "sugars_g": 42.0, "protein_g": 2.1, "sodium_mg": 420}}
-{"image": "images/label_0029.png", "truth": {"serving_size": "170 g", "calories": 445, "total_fat_g": 28.2, "total_carbs_g": 14.0, "sugars_g": 6.0, "protein_g": 20.3, "sodium_mg": 220}}
-{"image": "images/label_0030.png", "truth": {"serving_size": "240 ml", "calories": 300, "total_fat_g": 20.3, "total_carbs_g": 31.0, "sugars_g": 28.0, "protein_g": 15.3, "sodium_mg": 215}}
-{"image": "images/label_0031.png", "truth": {"serving_size": "55 g", "calories": 110, "total_fat_g": 0.7, "total_carbs_g": 53.0, "sugars_g": 12.0, "protein_g": 7.3, "sodium_mg": 605}}
-{"image": "images/label_0032.png", "truth": {"serving_size": "100 g", "calories": 460, "total_fat_g": 0.2, "total_carbs_g": 11.0, "sugars_g": 10.0, "protein_g": 22.5, "sodium_mg": 135}}
-{"image": "images/label_0033.png", "truth": {"serving_size": "40 g (about 12 pieces)", "calories": 375, "total_fat_g": 17.9, "total_carbs_g": 44.0, "sugars_g": 33.0, "protein_g": 28.5, "sodium_mg": 565}}
-{"image": "images/label_0034.png", "truth": {"serving_size": "45 ml", "calories": 350, "total_fat_g": 14.5, "total_carbs_g": 51.0, "sugars_g": 49.0, "protein_g": 7.2, "sodium_mg": 560}}
-{"image": "images/label_0035.png", "truth": {"serving_size": "40 g", "calories": 115, "total_fat_g": 21.2, "total_carbs_g": 26.0, "sugars_g": 22.0, "protein_g": 1.9, "sodium_mg": 520}}
-{"image": "images/label_0036.png", "truth": {"serving_size": "28 g (1 cup)", "calories": 20, "total_fat_g": 28.3, "total_carbs_g": 26.0, "sugars_g": 15.0, "protein_g": 9.0, "sodium_mg": 495}}
-{"image": "images/label_0037.png", "truth": {"serving_size": "55 g (about 12 pieces)", "calories": 265, "total_fat_g": 10.1, "total_carbs_g": 33.0, "sugars_g": 1.0, "protein_g": 20.4, "sodium_mg": 515}}
-{"image": "images/label_0038.png", "truth": {"serving_size": "28 g", "calories": 105, "total_fat_g": 26.0, "total_carbs_g": 43.0, "sugars_g": 27.0, "protein_g": 5.5, "sodium_mg": 330}}
-{"image": "images/label_0039.png", "truth": {"serving_size": "100 ml", "calories": 320, "total_fat_g": 0.6, "total_carbs_g": 55.0, "sugars_g": 5.0, "protein_g": 16.2, "sodium_mg": 445}}
-{"image": "images/label_0040.png", "truth": {"serving_size": "240 g", "calories": 320, "total_fat_g": 20.1, "total_carbs_g": 17.0, "sugars_g": 4.0, "protein_g": 16.9, "sodium_mg": 275}}
-{"image": "images/label_0041.png", "truth": {"serving_size": "40 ml", "calories": 215, "total_fat_g": 17.3, "total_carbs_g": 8.0, "sugars_g": 0.0, "protein_g": 27.2, "sodium_mg": 480}}
-{"image": "images/label_0042.png", "truth": {"serving_size": "240 g", "calories": 520, "total_fat_g": 1.2, "total_carbs_g": 52.0, "sugars_g": 36.0, "protein_g": 16.0, "sodium_mg": 470}}
-{"image": "images/label_0043.png", "truth": {"serving_size": "60 g (about 12 pieces)", "calories": 295, "total_fat_g": 5.3, "total_carbs_g": 47.0, "sugars_g": 9.0, "protein_g": 15.7, "sodium_mg": 345}}
-{"image": "images/label_0044.png", "truth": {"serving_size": "60 g", "calories": 195, "total_fat_g": 26.4, "total_carbs_g": 55.0, "sugars_g": 5.0, "protein_g": 7.3, "sodium_mg": 590}}
-{"image": "images/label_0045.png", "truth": {"serving_size": "55 ml", "calories": 465, "total_fat_g": 26.4, "total_carbs_g": 19.0, "sugars_g": 19.0, "protein_g": 16.7, "sodium_mg": 660}}
-{"image": "images/label_0046.png", "truth": {"serving_size": "150 g (about 12 pieces)", "calories": 75, "total_fat_g": 8.8, "total_carbs_g": 52.0, "sugars_g": 1.0, "protein_g": 12.1, "sodium_mg": 310}}
-{"image": "images/label_0047.png", "truth": {"serving_size": "60 g (about 12 pieces)", "calories": 180, "total_fat_g": 6.9, "total_carbs_g": 19.0, "sugars_g": 9.0, "protein_g": 21.6, "sodium_mg": 400}}
-{"image": "images/label_0048.png", "truth": {"serving_size": "240 g (1 cup)", "calories": 80, "total_fat_g": 25.0, "total_carbs_g": 40.0, "sugars_g": 18.0, "protein_g": 8.9, "sodium_mg": 460}}
-{"image": "images/label_0049.png", "truth": {"serving_size": "40 g (about 12 pieces)", "calories": 385, "total_fat_g": 8.5, "total_carbs_g": 8.0, "sugars_g": 0.0, "protein_g": 14.4, "sodium_mg": 435}}
-{"image": "images/label_0050.png", "truth": {"serving_size": "28 g", "calories": 210, "total_fat_g": 2.6, "total_carbs_g": 11.0, "sugars_g": 9.0, "protein_g": 7.4, "sodium_mg": 530}}
-{"image": "images/label_0051.png", "truth": {"serving_size": "240 g (about 12 pieces)", "calories": 415, "total_fat_g": 1.8, "total_carbs_g": 21.0, "sugars_g": 18.0, "protein_g": 28.8, "sodium_mg": 125}}
-{"image": "images/label_0052.png", "truth": {"serving_size": "28 g (about 12 pieces)", "calories": 400, "total_fat_g": 14.1, "total_carbs_g": 30.0, "sugars_g": 22.0, "protein_g": 1.0, "sodium_mg": 365}}
-{"image": "images/label_0053.png", "truth": {"serving_size": "45 g (about 12 pieces)", "calories": 160, "total_fat_g": 19.4, "total_carbs_g": 9.0, "sugars_g": 8.0, "protein_g": 27.3, "sodium_mg": 180}}
-{"image": "images/label_0054.png", "truth": {"serving_size": "150 g", "calories": 465, "total_fat_g": 12.1, "total_carbs_g": 31.0, "sugars_g": 19.0, "protein_g": 8.2, "sodium_mg": 690}}
-{"image": "images/label_0055.png", "truth": {"serving_size": "28 g", "calories": 505, "total_fat_g": 20.2, "total_carbs_g": 16.0, "sugars_g": 0.0, "protein_g": 8.1, "sodium_mg": 50}}
-{"image": "images/label_0056.png", "truth": {"serving_size": "240 g (about 12 pieces)", "calories": 75, "total_fat_g": 14.1, "total_carbs_g": 42.0, "sugars_g": 31.0, "protein_g": 12.3, "sodium_mg": 410}}
-{"image": "images/label_0057.png", "truth": {"serving_size": "170 g", "calories": 220, "total_fat_g": 7.6, "total_carbs_g": 31.0, "sugars_g": 5.0, "protein_g": 3.5, "sodium_mg": 515}}
-{"image": "images/label_0058.png", "truth": {"serving_size": "150 g (about 12 pieces)", "calories": 150, "total_fat_g": 8.0, "total_carbs_g": 50.0, "sugars_g": 3.0, "protein_g": 3.9, "sodium_mg": 365}}
-{"image": "images/label_0059.png", "truth": {"serving_size": "170 g", "calories": 75, "total_fat_g": 6.7, "total_carbs_g": 37.0, "sugars_g": 26.0, "protein_g": 25.2, "sodium_mg": 145}}
-{"image": "images/label_0060.png", "truth": {"serving_size": "55 g (about 12 pieces)", "calories": 320, "total_fat_g": 7.3, "total_carbs_g": 55.0, "sugars_g": 30.0, "protein_g": 16.5, "sodium_mg": 490}}
-{"image": "images/label_0061.png", "truth": {"serving_size": "170 ml", "calories": 200, "total_fat_g": 21.8, "total_carbs_g": 54.0, "sugars_g": 0.0, "protein_g": 25.1, "sodium_mg": 625}}
-{"image": "images/label_0062.png", "truth": {"serving_size": "60 g", "calories": 385, "total_fat_g": 11.5, "total_carbs_g": 46.0, "sugars_g": 15.0, "protein_g": 25.7, "sodium_mg": 525}}
-{"image": "images/label_0063.png", "truth": {"serving_size": "150 g", "calories": 395, "total_fat_g": 10.0, "total_carbs_g": 10.0, "sugars_g": 8.0, "protein_g": 3.0, "sodium_mg": 560}}
-{"image": "images/label_0064.png", "truth": {"serving_size": "55 ml", "calories": 435, "total_fat_g": 2.4, "total_carbs_g": 41.0, "sugars_g": 25.0, "protein_g": 9.9, "sodium_mg": 680}}
-{"image": "images/label_0065.png", "truth": {"serving_size": "55 g", "calories": 295, "total_fat_g": 29.4, "total_carbs_g": 49.0, "sugars_g": 5.0, "protein_g": 22.8, "sodium_mg": 125}}
-{"image": "images/label_0066.png", "truth": {"serving_size": "60 g (about 12 pieces)", "calories": 355, "total_fat_g": 12.4, "total_carbs_g": 11.0, "sugars_g": 3.0, "protein_g": 20.5, "sodium_mg": 230}}
-{"image": "images/label_0067.png", "truth": {"serving_size": "150 ml", "calories": 445, "total_fat_g": 0.3, "total_carbs_g": 31.0, "sugars_g": 16.0, "protein_g": 24.1, "sodium_mg": 365}}
-{"image": "images/label_0068.png", "truth": {"serving_size": "100 ml", "calories": 145, "total_fat_g": 30.0, "total_carbs_g": 31.0, "sugars_g": 19.0, "protein_g": 25.6, "sodium_mg": 135}}
-{"image": "images/label_0069.png", "truth": {"serving_size": "100 ml", "calories": 570, "total_fat_g": 20.6, "total_carbs_g": 2.0, "sugars_g": 2.0, "protein_g": 22.3, "sodium_mg": 60}}
-{"image": "images/label_0070.png", "truth": {"serving_size": "45 g (1 cup)", "calories": 420, "total_fat_g": 2.9, "total_carbs_g": 18.0, "sugars_g": 4.0, "protein_g": 18.8, "sodium_mg": 50}}
-{"image": "images/label_0071.png", "truth": {"serving_size": "100 g", "calories": 520, "total_fat_g": 16.2, "total_carbs_g": 14.0, "sugars_g": 2.0, "protein_g": 29.1, "sodium_mg": 675}}
-{"image": "images/label_0072.png", "truth": {"serving_size": "150 g", "calories": 570, "total_fat_g": 20.3, "total_carbs_g": 11.0, "sugars_g": 3.0, "protein_g": 20.2, "sodium_mg": 505}}
-{"image": "images/label_0073.png", "truth": {"serving_size": "55 g (1 cup)", "calories": 425, "total_fat_g": 28.2, "total_carbs_g": 26.0, "sugars_g": 26.0, "protein_g": 3.3, "sodium_mg": 295}}
-{"image": "images/label_0074.png", "truth": {"serving_size": "150 ml", "calories": 90, "total_fat_g": 4.2, "total_carbs_g": 43.0, "sugars_g": 26.0, "protein_g": 28.4, "sodium_mg": 385}}
-{"image": "images/label_0075.png", "truth": {"serving_size": "170 g (about 12 pieces)", "calories": 585, "total_fat_g": 12.4, "total_carbs_g": 39.0, "sugars_g": 9.0, "protein_g": 3.0, "sodium_mg": 625}}
-{"image": "images/label_0076.png", "truth": {"serving_size": "60 g (1 cup)", "calories": 245, "total_fat_g": 1.8, "total_carbs_g": 59.0, "sugars_g": 41.0, "protein_g": 8.3, "sodium_mg": 155}}
-{"image": "images/label_0077.png", "truth": {"serving_size": "45 g", "calories": 150, "total_fat_g": 2.1, "total_carbs_g": 52.0, "sugars_g": 36.0, "protein_g": 23.0, "sodium_mg": 265}}
-{"image": "images/label_0078.png", "truth": {"serving_size": "40 g (1 cup)", "calories": 90, "total_fat_g": 19.8, "total_carbs_g": 18.0, "sugars_g": 5.0, "protein_g": 0.8, "sodium_mg": 15}}
-{"image": "images/label_0079.png", "truth": {"serving_size": "30 g", "calories": 515, "total_fat_g": 10.9, "total_carbs_g": 32.0, "sugars_g": 28.0, "protein_g": 17.8, "sodium_mg": 575}}
+{"image": "images/label_0000.png", "truth": {"serving_size": "30 g", "calories": 175, "total_fat_g": 7.0, "total_carbs_g": 49.0, "sugars_g": 17.0, "protein_g": 22.0, "sodium_mg": 695}}
+{"image": "images/label_0001.png", "truth": {"serving_size": "170 g (about 12 pieces)", "calories": 395, "total_fat_g": 8.0, "total_carbs_g": 16.0, "sugars_g": 14.0, "protein_g": 26.0, "sodium_mg": 200}}
+{"image": "images/label_0002.png", "truth": {"serving_size": "100 g", "calories": 405, "total_fat_g": 8.0, "total_carbs_g": 24.0, "sugars_g": 11.0, "protein_g": 1.0, "sodium_mg": 585}}
+{"image": "images/label_0003.png", "truth": {"serving_size": "60 g (1 cup)", "calories": 60, "total_fat_g": 1.5, "total_carbs_g": 14.0, "sugars_g": 11.0, "protein_g": 7.0, "sodium_mg": 370}}
+{"image": "images/label_0004.png", "truth": {"serving_size": "60 g", "calories": 465, "total_fat_g": 28.0, "total_carbs_g": 44.0, "sugars_g": 17.0, "protein_g": 19.0, "sodium_mg": 215}}
+{"image": "images/label_0005.png", "truth": {"serving_size": "170 g", "calories": 555, "total_fat_g": 23.0, "total_carbs_g": 45.0, "sugars_g": 20.0, "protein_g": 2.0, "sodium_mg": 40}}
+{"image": "images/label_0006.png", "truth": {"serving_size": "60 g", "calories": 270, "total_fat_g": 27.0, "total_carbs_g": 43.0, "sugars_g": 31.0, "protein_g": 19.0, "sodium_mg": 180}}
+{"image": "images/label_0007.png", "truth": {"serving_size": "240 g (about 12 pieces)", "calories": 105, "total_fat_g": 15.0, "total_carbs_g": 25.0, "sugars_g": 7.0, "protein_g": 3.0, "sodium_mg": 60}}
+{"image": "images/label_0008.png", "truth": {"serving_size": "55 g (1 cup)", "calories": 455, "total_fat_g": 22.0, "total_carbs_g": 57.0, "sugars_g": 0.0, "protein_g": 20.0, "sodium_mg": 685}}
+{"image": "images/label_0009.png", "truth": {"serving_size": "55 g (1 cup)", "calories": 340, "total_fat_g": 27.0, "total_carbs_g": 50.0, "sugars_g": 11.0, "protein_g": 26.0, "sodium_mg": 380}}
+{"image": "images/label_0010.png", "truth": {"serving_size": "28 g (1 cup)", "calories": 30, "total_fat_g": 3.5, "total_carbs_g": 22.0, "sugars_g": 15.0, "protein_g": 11.0, "sodium_mg": 390}}
+{"image": "images/label_0011.png", "truth": {"serving_size": "170 g", "calories": 320, "total_fat_g": 28.0, "total_carbs_g": 10.0, "sugars_g": 10.0, "protein_g": 5.0, "sodium_mg": 675}}
+{"image": "images/label_0012.png", "truth": {"serving_size": "100 ml", "calories": 350, "total_fat_g": 14.0, "total_carbs_g": 30.0, "sugars_g": 28.0, "protein_g": 7.0, "sodium_mg": 80}}
+{"image": "images/label_0013.png", "truth": {"serving_size": "30 g", "calories": 65, "total_fat_g": 15.0, "total_carbs_g": 57.0, "sugars_g": 21.0, "protein_g": 8.0, "sodium_mg": 620}}
+{"image": "images/label_0014.png", "truth": {"serving_size": "30 g", "calories": 245, "total_fat_g": 13.0, "total_carbs_g": 44.0, "sugars_g": 27.0, "protein_g": 14.0, "sodium_mg": 65}}
+{"image": "images/label_0015.png", "truth": {"serving_size": "45 g (1 cup)", "calories": 290, "total_fat_g": 6.0, "total_carbs_g": 30.0, "sugars_g": 4.0, "protein_g": 14.0, "sodium_mg": 95}}
+{"image": "images/label_0016.png", "truth": {"serving_size": "30 g", "calories": 330, "total_fat_g": 14.0, "total_carbs_g": 12.0, "sugars_g": 6.0, "protein_g": 26.0, "sodium_mg": 75}}
+{"image": "images/label_0017.png", "truth": {"serving_size": "100 g (1 cup)", "calories": 115, "total_fat_g": 6.0, "total_carbs_g": 44.0, "sugars_g": 31.0, "protein_g": 7.0, "sodium_mg": 70}}
+{"image": "images/label_0018.png", "truth": {"serving_size": "170 g", "calories": 70, "total_fat_g": 26.0, "total_carbs_g": 5.0, "sugars_g": 4.0, "protein_g": 2.0, "sodium_mg": 85}}
+{"image": "images/label_0019.png", "truth": {"serving_size": "100 g (1 cup)", "calories": 220, "total_fat_g": 28.0, "total_carbs_g": 38.0, "sugars_g": 33.0, "protein_g": 6.0, "sodium_mg": 400}}
+{"image": "images/label_0020.png", "truth": {"serving_size": "150 g (1 cup)", "calories": 65, "total_fat_g": 16.0, "total_carbs_g": 38.0, "sugars_g": 6.0, "protein_g": 15.0, "sodium_mg": 165}}
+{"image": "images/label_0021.png", "truth": {"serving_size": "240 g (1 cup)", "calories": 540, "total_fat_g": 17.0, "total_carbs_g": 2.0, "sugars_g": 2.0, "protein_g": 28.0, "sodium_mg": 130}}
+{"image": "images/label_0022.png", "truth": {"serving_size": "60 g", "calories": 565, "total_fat_g": 8.0, "total_carbs_g": 45.0, "sugars_g": 40.0, "protein_g": 15.0, "sodium_mg": 65}}
+{"image": "images/label_0023.png", "truth": {"serving_size": "40 g (about 12 pieces)", "calories": 375, "total_fat_g": 0.0, "total_carbs_g": 37.0, "sugars_g": 27.0, "protein_g": 2.0, "sodium_mg": 190}}
+{"image": "images/label_0024.png", "truth": {"serving_size": "28 ml", "calories": 445, "total_fat_g": 3.0, "total_carbs_g": 15.0, "sugars_g": 7.0, "protein_g": 23.0, "sodium_mg": 520}}
+{"image": "images/label_0025.png", "truth": {"serving_size": "100 g", "calories": 230, "total_fat_g": 23.0, "total_carbs_g": 13.0, "sugars_g": 11.0, "protein_g": 12.0, "sodium_mg": 315}}
+{"image": "images/label_0026.png", "truth": {"serving_size": "55 g", "calories": 440, "total_fat_g": 6.0, "total_carbs_g": 16.0, "sugars_g": 0.0, "protein_g": 10.0, "sodium_mg": 85}}
+{"image": "images/label_0027.png", "truth": {"serving_size": "28 g", "calories": 130, "total_fat_g": 17.0, "total_carbs_g": 58.0, "sugars_g": 16.0, "protein_g": 30.0, "sodium_mg": 45}}
+{"image": "images/label_0028.png", "truth": {"serving_size": "240 g", "calories": 470, "total_fat_g": 13.0, "total_carbs_g": 18.0, "sugars_g": 1.0, "protein_g": 16.0, "sodium_mg": 685}}
+{"image": "images/label_0029.png", "truth": {"serving_size": "60 g", "calories": 340, "total_fat_g": 9.0, "total_carbs_g": 48.0, "sugars_g": 19.0, "protein_g": 12.0, "sodium_mg": 515}}
+{"image": "images/label_0030.png", "truth": {"serving_size": "40 g (1 cup)", "calories": 275, "total_fat_g": 16.0, "total_carbs_g": 38.0, "sugars_g": 19.0, "protein_g": 0.0, "sodium_mg": 365}}
+{"image": "images/label_0031.png", "truth": {"serving_size": "40 g", "calories": 440, "total_fat_g": 19.0, "total_carbs_g": 20.0, "sugars_g": 16.0, "protein_g": 10.0, "sodium_mg": 300}}
+{"image": "images/label_0032.png", "truth": {"serving_size": "30 g (about 12 pieces)", "calories": 420, "total_fat_g": 17.0, "total_carbs_g": 28.0, "sugars_g": 28.0, "protein_g": 22.0, "sodium_mg": 490}}
+{"image": "images/label_0033.png", "truth": {"serving_size": "30 g (about 12 pieces)", "calories": 530, "total_fat_g": 29.0, "total_carbs_g": 16.0, "sugars_g": 5.0, "protein_g": 16.0, "sodium_mg": 60}}
+{"image": "images/label_0034.png", "truth": {"serving_size": "240 ml", "calories": 410, "total_fat_g": 24.0, "total_carbs_g": 50.0, "sugars_g": 28.0, "protein_g": 27.0, "sodium_mg": 545}}
+{"image": "images/label_0035.png", "truth": {"serving_size": "55 g (1 cup)", "calories": 195, "total_fat_g": 13.0, "total_carbs_g": 33.0, "sugars_g": 15.0, "protein_g": 21.0, "sodium_mg": 300}}
+{"image": "images/label_0036.png", "truth": {"serving_size": "45 g", "calories": 230, "total_fat_g": 16.0, "total_carbs_g": 28.0, "sugars_g": 13.0, "protein_g": 12.0, "sodium_mg": 260}}
+{"image": "images/label_0037.png", "truth": {"serving_size": "28 ml", "calories": 565, "total_fat_g": 27.0, "total_carbs_g": 21.0, "sugars_g": 12.0, "protein_g": 25.0, "sodium_mg": 685}}
+{"image": "images/label_0038.png", "truth": {"serving_size": "100 ml", "calories": 530, "total_fat_g": 12.0, "total_carbs_g": 44.0, "sugars_g": 43.0, "protein_g": 5.0, "sodium_mg": 595}}
+{"image": "images/label_0039.png", "truth": {"serving_size": "100 g", "calories": 135, "total_fat_g": 1.5, "total_carbs_g": 57.0, "sugars_g": 29.0, "protein_g": 11.0, "sodium_mg": 270}}
+{"image": "images/label_0040.png", "truth": {"serving_size": "30 g (about 12 pieces)", "calories": 240, "total_fat_g": 7.0, "total_carbs_g": 3.0, "sugars_g": 0.0, "protein_g": 2.0, "sodium_mg": 50}}
+{"image": "images/label_0041.png", "truth": {"serving_size": "45 g (about 12 pieces)", "calories": 510, "total_fat_g": 11.0, "total_carbs_g": 46.0, "sugars_g": 16.0, "protein_g": 18.0, "sodium_mg": 145}}
+{"image": "images/label_0042.png", "truth": {"serving_size": "100 g", "calories": 460, "total_fat_g": 25.0, "total_carbs_g": 6.0, "sugars_g": 4.0, "protein_g": 7.0, "sodium_mg": 385}}
+{"image": "images/label_0043.png", "truth": {"serving_size": "170 ml", "calories": 545, "total_fat_g": 15.0, "total_carbs_g": 2.0, "sugars_g": 1.0, "protein_g": 13.0, "sodium_mg": 460}}
+{"image": "images/label_0044.png", "truth": {"serving_size": "170 g (about 12 pieces)", "calories": 545, "total_fat_g": 22.0, "total_carbs_g": 31.0, "sugars_g": 27.0, "protein_g": 8.0, "sodium_mg": 310}}
+{"image": "images/label_0045.png", "truth": {"serving_size": "150 ml", "calories": 155, "total_fat_g": 11.0, "total_carbs_g": 13.0, "sugars_g": 7.0, "protein_g": 8.0, "sodium_mg": 355}}
+{"image": "images/label_0046.png", "truth": {"serving_size": "170 g", "calories": 430, "total_fat_g": 21.0, "total_carbs_g": 46.0, "sugars_g": 30.0, "protein_g": 13.0, "sodium_mg": 20}}
+{"image": "images/label_0047.png", "truth": {"serving_size": "170 ml", "calories": 370, "total_fat_g": 10.0, "total_carbs_g": 29.0, "sugars_g": 23.0, "protein_g": 21.0, "sodium_mg": 345}}
+{"image": "images/label_0048.png", "truth": {"serving_size": "40 g", "calories": 195, "total_fat_g": 22.0, "total_carbs_g": 15.0, "sugars_g": 15.0, "protein_g": 29.0, "sodium_mg": 670}}
+{"image": "images/label_0049.png", "truth": {"serving_size": "40 ml", "calories": 370, "total_fat_g": 9.0, "total_carbs_g": 4.0, "sugars_g": 0.0, "protein_g": 28.0, "sodium_mg": 625}}
+{"image": "images/label_0050.png", "truth": {"serving_size": "150 g", "calories": 275, "total_fat_g": 15.0, "total_carbs_g": 54.0, "sugars_g": 4.0, "protein_g": 17.0, "sodium_mg": 65}}
+{"image": "images/label_0051.png", "truth": {"serving_size": "240 g (1 cup)", "calories": 260, "total_fat_g": 14.0, "total_carbs_g": 16.0, "sugars_g": 16.0, "protein_g": 13.0, "sodium_mg": 545}}
+{"image": "images/label_0052.png", "truth": {"serving_size": "55 g", "calories": 130, "total_fat_g": 17.0, "total_carbs_g": 12.0, "sugars_g": 3.0, "protein_g": 5.0, "sodium_mg": 520}}
+{"image": "images/label_0053.png", "truth": {"serving_size": "30 g", "calories": 440, "total_fat_g": 24.0, "total_carbs_g": 18.0, "sugars_g": 18.0, "protein_g": 6.0, "sodium_mg": 145}}
+{"image": "images/label_0054.png", "truth": {"serving_size": "240 ml", "calories": 315, "total_fat_g": 21.0, "total_carbs_g": 30.0, "sugars_g": 3.0, "protein_g": 21.0, "sodium_mg": 345}}
+{"image": "images/label_0055.png", "truth": {"serving_size": "240 ml", "calories": 165, "total_fat_g": 29.0, "total_carbs_g": 3.0, "sugars_g": 0.0, "protein_g": 25.0, "sodium_mg": 25}}
+{"image": "images/label_0056.png", "truth": {"serving_size": "55 g", "calories": 425, "total_fat_g": 24.0, "total_carbs_g": 39.0, "sugars_g": 27.0, "protein_g": 29.0, "sodium_mg": 600}}
+{"image": "images/label_0057.png", "truth": {"serving_size": "100 g (1 cup)", "calories": 75, "total_fat_g": 9.0, "total_carbs_g": 4.0, "sugars_g": 3.0, "protein_g": 10.0, "sodium_mg": 515}}
+{"image": "images/label_0058.png", "truth": {"serving_size": "150 g (about 12 pieces)", "calories": 150, "total_fat_g": 8.0, "total_carbs_g": 50.0, "sugars_g": 3.0, "protein_g": 4.0, "sodium_mg": 365}}
+{"image": "images/label_0059.png", "truth": {"serving_size": "40 ml", "calories": 370, "total_fat_g": 12.0, "total_carbs_g": 37.0, "sugars_g": 0.0, "protein_g": 7.0, "sodium_mg": 145}}
+{"image": "images/label_0060.png", "truth": {"serving_size": "55 g (about 12 pieces)", "calories": 320, "total_fat_g": 7.0, "total_carbs_g": 55.0, "sugars_g": 30.0, "protein_g": 17.0, "sodium_mg": 490}}
+{"image": "images/label_0061.png", "truth": {"serving_size": "170 ml", "calories": 200, "total_fat_g": 22.0, "total_carbs_g": 54.0, "sugars_g": 0.0, "protein_g": 25.0, "sodium_mg": 625}}
+{"image": "images/label_0062.png", "truth": {"serving_size": "60 g", "calories": 385, "total_fat_g": 11.0, "total_carbs_g": 46.0, "sugars_g": 15.0, "protein_g": 26.0, "sodium_mg": 525}}
+{"image": "images/label_0063.png", "truth": {"serving_size": "40 g (about 12 pieces)", "calories": 340, "total_fat_g": 29.0, "total_carbs_g": 4.0, "sugars_g": 1.0, "protein_g": 10.0, "sodium_mg": 125}}
+{"image": "images/label_0064.png", "truth": {"serving_size": "30 g (about 12 pieces)", "calories": 235, "total_fat_g": 19.0, "total_carbs_g": 52.0, "sugars_g": 16.0, "protein_g": 12.0, "sodium_mg": 100}}
+{"image": "images/label_0065.png", "truth": {"serving_size": "170 g", "calories": 170, "total_fat_g": 19.0, "total_carbs_g": 41.0, "sugars_g": 4.0, "protein_g": 28.0, "sodium_mg": 290}}
+{"image": "images/label_0066.png", "truth": {"serving_size": "40 ml", "calories": 45, "total_fat_g": 10.0, "total_carbs_g": 59.0, "sugars_g": 1.0, "protein_g": 2.0, "sodium_mg": 455}}
+{"image": "images/label_0067.png", "truth": {"serving_size": "40 g", "calories": 415, "total_fat_g": 20.0, "total_carbs_g": 41.0, "sugars_g": 24.0, "protein_g": 15.0, "sodium_mg": 180}}
+{"image": "images/label_0068.png", "truth": {"serving_size": "170 g", "calories": 240, "total_fat_g": 30.0, "total_carbs_g": 6.0, "sugars_g": 3.0, "protein_g": 9.0, "sodium_mg": 540}}
+{"image": "images/label_0069.png", "truth": {"serving_size": "240 ml", "calories": 465, "total_fat_g": 9.0, "total_carbs_g": 38.0, "sugars_g": 18.0, "protein_g": 29.0, "sodium_mg": 505}}
+{"image": "images/label_0070.png", "truth": {"serving_size": "55 g", "calories": 160, "total_fat_g": 19.0, "total_carbs_g": 40.0, "sugars_g": 22.0, "protein_g": 19.0, "sodium_mg": 175}}
+{"image": "images/label_0071.png", "truth": {"serving_size": "30 ml", "calories": 130, "total_fat_g": 6.0, "total_carbs_g": 22.0, "sugars_g": 13.0, "protein_g": 24.0, "sodium_mg": 465}}
+{"image": "images/label_0072.png", "truth": {"serving_size": "55 ml", "calories": 315, "total_fat_g": 29.0, "total_carbs_g": 53.0, "sugars_g": 7.0, "protein_g": 4.0, "sodium_mg": 285}}
+{"image": "images/label_0073.png", "truth": {"serving_size": "170 g", "calories": 450, "total_fat_g": 22.0, "total_carbs_g": 31.0, "sugars_g": 23.0, "protein_g": 8.0, "sodium_mg": 485}}
+{"image": "images/label_0074.png", "truth": {"serving_size": "60 g (1 cup)", "calories": 425, "total_fat_g": 25.0, "total_carbs_g": 16.0, "sugars_g": 2.0, "protein_g": 27.0, "sodium_mg": 385}}
+{"image": "images/label_0075.png", "truth": {"serving_size": "170 g", "calories": 255, "total_fat_g": 20.0, "total_carbs_g": 26.0, "sugars_g": 14.0, "protein_g": 22.0, "sodium_mg": 690}}
+{"image": "images/label_0076.png", "truth": {"serving_size": "55 g", "calories": 155, "total_fat_g": 13.0, "total_carbs_g": 46.0, "sugars_g": 23.0, "protein_g": 29.0, "sodium_mg": 460}}
+{"image": "images/label_0077.png", "truth": {"serving_size": "150 g", "calories": 430, "total_fat_g": 19.0, "total_carbs_g": 44.0, "sugars_g": 13.0, "protein_g": 29.0, "sodium_mg": 60}}
+{"image": "images/label_0078.png", "truth": {"serving_size": "240 g", "calories": 230, "total_fat_g": 23.0, "total_carbs_g": 54.0, "sugars_g": 14.0, "protein_g": 24.0, "sodium_mg": 0}}
+{"image": "images/label_0079.png", "truth": {"serving_size": "60 g", "calories": 30, "total_fat_g": 5.0, "total_carbs_g": 39.0, "sugars_g": 20.0, "protein_g": 2.0, "sodium_mg": 535}}
+{"image": "images/label_0080.png", "truth": {"serving_size": "170 g", "calories": 485, "total_fat_g": 23.0, "total_carbs_g": 41.0, "sugars_g": 2.0, "protein_g": 26.0, "sodium_mg": 665}}
+{"image": "images/label_0081.png", "truth": {"serving_size": "150 g (about 12 pieces)", "calories": 225, "total_fat_g": 18.0, "total_carbs_g": 6.0, "sugars_g": 0.0, "protein_g": 2.0, "sodium_mg": 350}}
+{"image": "images/label_0082.png", "truth": {"serving_size": "170 g (1 cup)", "calories": 525, "total_fat_g": 21.0, "total_carbs_g": 29.0, "sugars_g": 3.0, "protein_g": 26.0, "sodium_mg": 275}}
+{"image": "images/label_0083.png", "truth": {"serving_size": "60 ml", "calories": 455, "total_fat_g": 28.0, "total_carbs_g": 25.0, "sugars_g": 4.0, "protein_g": 2.0, "sodium_mg": 105}}
+{"image": "images/label_0084.png", "truth": {"serving_size": "170 g (1 cup)", "calories": 95, "total_fat_g": 12.0, "total_carbs_g": 23.0, "sugars_g": 21.0, "protein_g": 26.0, "sodium_mg": 540}}
+{"image": "images/label_0085.png", "truth": {"serving_size": "150 g", "calories": 240, "total_fat_g": 25.0, "total_carbs_g": 56.0, "sugars_g": 6.0, "protein_g": 11.0, "sodium_mg": 355}}
+{"image": "images/label_0086.png", "truth": {"serving_size": "170 g", "calories": 35, "total_fat_g": 5.0, "total_carbs_g": 40.0, "sugars_g": 17.0, "protein_g": 21.0, "sodium_mg": 395}}
+{"image": "images/label_0087.png", "truth": {"serving_size": "28 g", "calories": 155, "total_fat_g": 11.0, "total_carbs_g": 49.0, "sugars_g": 33.0, "protein_g": 14.0, "sodium_mg": 200}}
+{"image": "images/label_0088.png", "truth": {"serving_size": "240 g", "calories": 190, "total_fat_g": 13.0, "total_carbs_g": 45.0, "sugars_g": 5.0, "protein_g": 13.0, "sodium_mg": 565}}
+{"image": "images/label_0089.png", "truth": {"serving_size": "150 g (1 cup)", "calories": 45, "total_fat_g": 7.0, "total_carbs_g": 44.0, "sugars_g": 19.0, "protein_g": 30.0, "sodium_mg": 70}}
+{"image": "images/label_0090.png", "truth": {"serving_size": "30 g", "calories": 130, "total_fat_g": 4.0, "total_carbs_g": 33.0, "sugars_g": 27.0, "protein_g": 16.0, "sodium_mg": 290}}
+{"image": "images/label_0091.png", "truth": {"serving_size": "60 g (1 cup)", "calories": 275, "total_fat_g": 21.0, "total_carbs_g": 29.0, "sugars_g": 18.0, "protein_g": 13.0, "sodium_mg": 145}}
+{"image": "images/label_0092.png", "truth": {"serving_size": "100 g", "calories": 395, "total_fat_g": 12.0, "total_carbs_g": 17.0, "sugars_g": 13.0, "protein_g": 2.0, "sodium_mg": 395}}
+{"image": "images/label_0093.png", "truth": {"serving_size": "45 ml", "calories": 540, "total_fat_g": 19.0, "total_carbs_g": 24.0, "sugars_g": 23.0, "protein_g": 4.0, "sodium_mg": 130}}
+{"image": "images/label_0094.png", "truth": {"serving_size": "150 g (about 12 pieces)", "calories": 505, "total_fat_g": 17.0, "total_carbs_g": 50.0, "sugars_g": 36.0, "protein_g": 20.0, "sodium_mg": 410}}
+{"image": "images/label_0095.png", "truth": {"serving_size": "240 g", "calories": 65, "total_fat_g": 9.0, "total_carbs_g": 24.0, "sugars_g": 16.0, "protein_g": 14.0, "sodium_mg": 70}}
+{"image": "images/label_0096.png", "truth": {"serving_size": "170 g", "calories": 535, "total_fat_g": 17.0, "total_carbs_g": 30.0, "sugars_g": 29.0, "protein_g": 6.0, "sodium_mg": 605}}
+{"image": "images/label_0097.png", "truth": {"serving_size": "30 g (1 cup)", "calories": 45, "total_fat_g": 7.0, "total_carbs_g": 43.0, "sugars_g": 11.0, "protein_g": 13.0, "sodium_mg": 560}}
+{"image": "images/label_0098.png", "truth": {"serving_size": "240 g", "calories": 430, "total_fat_g": 10.0, "total_carbs_g": 52.0, "sugars_g": 40.0, "protein_g": 10.0, "sodium_mg": 490}}
+{"image": "images/label_0099.png", "truth": {"serving_size": "60 ml", "calories": 270, "total_fat_g": 4.0, "total_carbs_g": 43.0, "sugars_g": 42.0, "protein_g": 21.0, "sodium_mg": 105}}
+{"image": "images/label_0100.png", "truth": {"serving_size": "170 g", "calories": 290, "total_fat_g": 15.0, "total_carbs_g": 43.0, "sugars_g": 42.0, "protein_g": 1.0, "sodium_mg": 395}}
+{"image": "images/label_0101.png", "truth": {"serving_size": "55 g", "calories": 550, "total_fat_g": 22.0, "total_carbs_g": 34.0, "sugars_g": 34.0, "protein_g": 16.0, "sodium_mg": 430}}
+{"image": "images/label_0102.png", "truth": {"serving_size": "40 g (about 12 pieces)", "calories": 250, "total_fat_g": 20.0, "total_carbs_g": 4.0, "sugars_g": 3.0, "protein_g": 7.0, "sodium_mg": 565}}
+{"image": "images/label_0103.png", "truth": {"serving_size": "45 ml", "calories": 300, "total_fat_g": 14.0, "total_carbs_g": 45.0, "sugars_g": 36.0, "protein_g": 8.0, "sodium_mg": 485}}
+{"image": "images/label_0104.png", "truth": {"serving_size": "55 g", "calories": 575, "total_fat_g": 11.0, "total_carbs_g": 43.0, "sugars_g": 30.0, "protein_g": 28.0, "sodium_mg": 660}}
+{"image": "images/label_0105.png", "truth": {"serving_size": "100 g", "calories": 540, "total_fat_g": 14.0, "total_carbs_g": 60.0, "sugars_g": 14.0, "protein_g": 10.0, "sodium_mg": 30}}
+{"image": "images/label_0106.png", "truth": {"serving_size": "28 ml", "calories": 525, "total_fat_g": 4.5, "total_carbs_g": 8.0, "sugars_g": 5.0, "protein_g": 1.0, "sodium_mg": 600}}
+{"image": "images/label_0107.png", "truth": {"serving_size": "170 g (1 cup)", "calories": 90, "total_fat_g": 23.0, "total_carbs_g": 35.0, "sugars_g": 27.0, "protein_g": 7.0, "sodium_mg": 155}}
+{"image": "images/label_0108.png", "truth": {"serving_size": "28 g (1 cup)", "calories": 475, "total_fat_g": 4.5, "total_carbs_g": 38.0, "sugars_g": 15.0, "protein_g": 13.0, "sodium_mg": 450}}
+{"image": "images/label_0109.png", "truth": {"serving_size": "170 g (1 cup)", "calories": 370, "total_fat_g": 0.5, "total_carbs_g": 34.0, "sugars_g": 32.0, "protein_g": 26.0, "sodium_mg": 55}}
+{"image": "images/label_0110.png", "truth": {"serving_size": "30 g (1 cup)", "calories": 230, "total_fat_g": 4.0, "total_carbs_g": 49.0, "sugars_g": 48.0, "protein_g": 11.0, "sodium_mg": 430}}
+{"image": "images/label_0111.png", "truth": {"serving_size": "150 g", "calories": 45, "total_fat_g": 24.0, "total_carbs_g": 20.0, "sugars_g": 6.0, "protein_g": 27.0, "sodium_mg": 400}}
+{"image": "images/label_0112.png", "truth": {"serving_size": "28 ml", "calories": 530, "total_fat_g": 11.0, "total_carbs_g": 19.0, "sugars_g": 3.0, "protein_g": 27.0, "sodium_mg": 560}}
+{"image": "images/label_0113.png", "truth": {"serving_size": "30 g (about 12 pieces)", "calories": 405, "total_fat_g": 30.0, "total_carbs_g": 7.0, "sugars_g": 6.0, "protein_g": 5.0, "sodium_mg": 375}}
+{"image": "images/label_0114.png", "truth": {"serving_size": "150 ml", "calories": 485, "total_fat_g": 26.0, "total_carbs_g": 30.0, "sugars_g": 1.0, "protein_g": 11.0, "sodium_mg": 555}}
+{"image": "images/label_0115.png", "truth": {"serving_size": "40 g", "calories": 450, "total_fat_g": 23.0, "total_carbs_g": 11.0, "sugars_g": 9.0, "protein_g": 1.0, "sodium_mg": 85}}
+{"image": "images/label_0116.png", "truth": {"serving_size": "150 ml", "calories": 505, "total_fat_g": 2.5, "total_carbs_g": 25.0, "sugars_g": 14.0, "protein_g": 4.0, "sodium_mg": 465}}
+{"image": "images/label_0117.png", "truth": {"serving_size": "170 g", "calories": 470, "total_fat_g": 13.0, "total_carbs_g": 18.0, "sugars_g": 8.0, "protein_g": 30.0, "sodium_mg": 365}}
+{"image": "images/label_0118.png", "truth": {"serving_size": "30 ml", "calories": 470, "total_fat_g": 2.0, "total_carbs_g": 44.0, "sugars_g": 22.0, "protein_g": 16.0, "sodium_mg": 380}}
+{"image": "images/label_0119.png", "truth": {"serving_size": "150 g", "calories": 385, "total_fat_g": 11.0, "total_carbs_g": 25.0, "sugars_g": 17.0, "protein_g": 24.0, "sodium_mg": 165}}
+{"image": "images/label_0120.png", "truth": {"serving_size": "100 g (1 cup)", "calories": 220, "total_fat_g": 19.0, "total_carbs_g": 6.0, "sugars_g": 1.0, "protein_g": 13.0, "sodium_mg": 660}}
+{"image": "images/label_0121.png", "truth": {"serving_size": "28 g", "calories": 210, "total_fat_g": 5.0, "total_carbs_g": 35.0, "sugars_g": 9.0, "protein_g": 10.0, "sodium_mg": 285}}
+{"image": "images/label_0122.png", "truth": {"serving_size": "40 ml", "calories": 75, "total_fat_g": 15.0, "total_carbs_g": 41.0, "sugars_g": 34.0, "protein_g": 5.0, "sodium_mg": 195}}
+{"image": "images/label_0123.png", "truth": {"serving_size": "28 g", "calories": 185, "total_fat_g": 20.0, "total_carbs_g": 4.0, "sugars_g": 4.0, "protein_g": 23.0, "sodium_mg": 530}}
+{"image": "images/label_0124.png", "truth": {"serving_size": "45 g (about 12 pieces)", "calories": 65, "total_fat_g": 21.0, "total_carbs_g": 21.0, "sugars_g": 14.0, "protein_g": 5.0, "sodium_mg": 530}}
+{"image": "images/label_0125.png", "truth": {"serving_size": "60 g (about 12 pieces)", "calories": 345, "total_fat_g": 17.0, "total_carbs_g": 10.0, "sugars_g": 5.0, "protein_g": 10.0, "sodium_mg": 595}}
+{"image": "images/label_0126.png", "truth": {"serving_size": "45 g", "calories": 385, "total_fat_g": 22.0, "total_carbs_g": 54.0, "sugars_g": 20.0, "protein_g": 6.0, "sodium_mg": 200}}
+{"image": "images/label_0127.png", "truth": {"serving_size": "45 g", "calories": 50, "total_fat_g": 1.5, "total_carbs_g": 39.0, "sugars_g": 22.0, "protein_g": 15.0, "sodium_mg": 600}}
+{"image": "images/label_0128.png", "truth": {"serving_size": "100 ml", "calories": 50, "total_fat_g": 17.0, "total_carbs_g": 4.0, "sugars_g": 3.0, "protein_g": 6.0, "sodium_mg": 365}}
+{"image": "images/label_0129.png", "truth": {"serving_size": "30 g", "calories": 255, "total_fat_g": 24.0, "total_carbs_g": 8.0, "sugars_g": 6.0, "protein_g": 10.0, "sodium_mg": 465}}
+{"image": "images/label_0130.png", "truth": {"serving_size": "150 g (1 cup)", "calories": 405, "total_fat_g": 27.0, "total_carbs_g": 31.0, "sugars_g": 9.0, "protein_g": 4.0, "sodium_mg": 405}}
+{"image": "images/label_0131.png", "truth": {"serving_size": "150 g (1 cup)", "calories": 540, "total_fat_g": 0.0, "total_carbs_g": 21.0, "sugars_g": 15.0, "protein_g": 10.0, "sodium_mg": 140}}
+{"image": "images/label_0132.png", "truth": {"serving_size": "240 g (1 cup)", "calories": 390, "total_fat_g": 14.0, "total_carbs_g": 16.0, "sugars_g": 1.0, "protein_g": 16.0, "sodium_mg": 485}}
+{"image": "images/label_0133.png", "truth": {"serving_size": "40 g (about 12 pieces)", "calories": 280, "total_fat_g": 15.0, "total_carbs_g": 46.0, "sugars_g": 13.0, "protein_g": 18.0, "sodium_mg": 600}}
+{"image": "images/label_0134.png", "truth": {"serving_size": "150 g (1 cup)", "calories": 130, "total_fat_g": 14.0, "total_carbs_g": 26.0, "sugars_g": 10.0, "protein_g": 16.0, "sodium_mg": 695}}
+{"image": "images/label_0135.png", "truth": {"serving_size": "45 ml", "calories": 470, "total_fat_g": 6.0, "total_carbs_g": 51.0, "sugars_g": 18.0, "protein_g": 21.0, "sodium_mg": 405}}
+{"image": "images/label_0136.png", "truth": {"serving_size": "100 ml", "calories": 110, "total_fat_g": 9.0, "total_carbs_g": 51.0, "sugars_g": 51.0, "protein_g": 9.0, "sodium_mg": 100}}
+{"image": "images/label_0137.png", "truth": {"serving_size": "170 ml", "calories": 410, "total_fat_g": 22.0, "total_carbs_g": 10.0, "sugars_g": 1.0, "protein_g": 7.0, "sodium_mg": 60}}
+{"image": "images/label_0138.png", "truth": {"serving_size": "40 g", "calories": 280, "total_fat_g": 20.0, "total_carbs_g": 37.0, "sugars_g": 10.0, "protein_g": 26.0, "sodium_mg": 605}}
+{"image": "images/label_0139.png", "truth": {"serving_size": "30 g (1 cup)", "calories": 130, "total_fat_g": 13.0, "total_carbs_g": 16.0, "sugars_g": 1.0, "protein_g": 25.0, "sodium_mg": 45}}
+{"image": "images/label_0140.png", "truth": {"serving_size": "60 ml", "calories": 585, "total_fat_g": 28.0, "total_carbs_g": 31.0, "sugars_g": 31.0, "protein_g": 26.0, "sodium_mg": 595}}
+{"image": "images/label_0141.png", "truth": {"serving_size": "28 ml", "calories": 380, "total_fat_g": 20.0, "total_carbs_g": 52.0, "sugars_g": 18.0, "protein_g": 6.0, "sodium_mg": 515}}
+{"image": "images/label_0142.png", "truth": {"serving_size": "45 g", "calories": 170, "total_fat_g": 13.0, "total_carbs_g": 18.0, "sugars_g": 12.0, "protein_g": 8.0, "sodium_mg": 420}}
+{"image": "images/label_0143.png", "truth": {"serving_size": "30 g (about 12 pieces)", "calories": 275, "total_fat_g": 21.0, "total_carbs_g": 21.0, "sugars_g": 5.0, "protein_g": 28.0, "sodium_mg": 395}}
+{"image": "images/label_0144.png", "truth": {"serving_size": "150 g (1 cup)", "calories": 465, "total_fat_g": 16.0, "total_carbs_g": 25.0, "sugars_g": 13.0, "protein_g": 14.0, "sodium_mg": 685}}
+{"image": "images/label_0145.png", "truth": {"serving_size": "170 g (about 12 pieces)", "calories": 65, "total_fat_g": 28.0, "total_carbs_g": 35.0, "sugars_g": 23.0, "protein_g": 3.0, "sodium_mg": 645}}
+{"image": "images/label_0146.png", "truth": {"serving_size": "45 g (1 cup)", "calories": 595, "total_fat_g": 15.0, "total_carbs_g": 33.0, "sugars_g": 5.0, "protein_g": 24.0, "sodium_mg": 580}}
+{"image": "images/label_0147.png", "truth": {"serving_size": "100 ml", "calories": 495, "total_fat_g": 7.0, "total_carbs_g": 54.0, "sugars_g": 0.0, "protein_g": 2.0, "sodium_mg": 540}}
+{"image": "images/label_0148.png", "truth": {"serving_size": "100 g", "calories": 510, "total_fat_g": 19.0, "total_carbs_g": 51.0, "sugars_g": 8.0, "protein_g": 22.0, "sodium_mg": 535}}
+{"image": "images/label_0149.png", "truth": {"serving_size": "170 g", "calories": 95, "total_fat_g": 5.0, "total_carbs_g": 43.0, "sugars_g": 22.0, "protein_g": 16.0, "sodium_mg": 675}}

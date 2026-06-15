@@ -50,9 +50,9 @@
           <a class="btn btn-ghost" href="#leaderboard">See the benchmark</a>
         </div>
         <ul class="hero-stats" id="heroStats">
-          <li><span class="stat-num" data-stat="systems">5</span><span class="stat-label">systems benchmarked</span></li>
+          <li><span class="stat-num grad" data-stat="f1">—</span><span class="stat-label">on-device F1</span></li>
           <li><span class="stat-num" data-stat="gold">—</span><span class="stat-label">gold examples</span></li>
-          <li><span class="stat-num" data-stat="cost">$0.00</span><span class="stat-label">on-device cost</span></li>
+          <li><span class="stat-num" data-stat="cost">$0.00</span><span class="stat-label">inference cost</span></li>
         </ul>
       </div>
       <div class="hero-panel">
@@ -163,7 +163,7 @@
     <section id="leaderboard" class="section wrap">
       <div class="section-head">
         <h2><span class="sec-idx">02</span> Benchmark leaderboard</h2>
-        <p>Every number below is produced by <code>eval/run_eval.py</code> against a held-out gold set — no hand-typed results. <span id="lbMeta" class="lb-meta"></span></p>
+        <p>Every number below is produced by <code>eval/run_eval.py</code> against a held-out gold set — no hand-typed results. Metrics use the standard slot-filling framing: <strong>precision</strong> = of fields it commits to, how many are right; <strong>recall</strong> = of all fields, how many it gets; <strong>F1</strong> = their harmonic mean. <span id="lbMeta" class="lb-meta"></span></p>
       </div>
 
       <div class="card table-card">
@@ -172,18 +172,26 @@
             <tr>
               <th>System</th>
               <th>Where it runs</th>
-              <th class="num">Field accuracy</th>
+              <th class="num">Precision</th>
+              <th class="num">Recall</th>
+              <th class="num">F1</th>
               <th class="num">Exact match</th>
-              <th class="num">p95 latency</th>
+              <th class="num">p95</th>
               <th class="num">Cost / 1k</th>
             </tr>
           </thead>
           <tbody id="lbBody">
-            <tr><td colspan="6" class="lb-loading">Loading results…</td></tr>
+            <tr><td colspan="8" class="lb-loading">Loading results…</td></tr>
           </tbody>
         </table>
       </div>
       <p class="lb-note" id="lbNote"></p>
+
+      <div class="breakdown" id="breakdown" hidden>
+        <h3 class="breakdown-title">Per-field F1 <span class="bd-sys" id="bdSys"></span></h3>
+        <p class="breakdown-sub">Where the on-device system is strong vs. where a fine-tuned VLM would earn its keep. Macro-F1 (unweighted field average): <strong id="bdMacro">—</strong></p>
+        <div class="bars" id="bdBars"></div>
+      </div>
     </section>
 
     <!-- ===================== METHOD ===================== -->
@@ -214,6 +222,7 @@
   <!-- Tesseract.js (on-device OCR) -->
   <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
   <script src="js/schema.js"></script>
+  <script src="js/preprocess.js"></script>
   <script src="js/parser.js"></script>
   <script src="js/ocr.js"></script>
   <script src="js/api.js"></script>

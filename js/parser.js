@@ -22,7 +22,9 @@
       .replace(/[_:=]+/g, " ")
       .replace(/(\d),(?=\d)/g, "$1.");   // comma decimal -> dot
     if (key === "calories") {
-      tail = tail.replace(/(\d)[ ]+(?=\d)/g, "$1"); // join split digits
+      // the big calorie figure is often fragmented or has a digit mis-read as
+      // "(0)" — strip brackets, then join split digits: "2 7 (0)" -> "270".
+      tail = tail.replace(/[()\[\]{}]/g, "").replace(/(\d)[ ]+(?=\d)/g, "$1");
     }
     const nums = tail.match(/\d+(?:\.\d+)?/g);
     if (!nums) return null;
@@ -65,8 +67,10 @@
       }
     }
 
-    // ---- numeric fields: scan each line for an alias, take the number ----
-    for (const line of lines) {
+    // ---- numeric fields: find a label alias, take the number on that line ----
+    const GRAM = ["total_fat_g", "total_carbs_g", "sugars_g", "protein_g"];
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
       for (const pat of PATTERNS) {
         if (out[pat.key] !== null) continue;
         for (const alias of pat.aliases) {
@@ -75,12 +79,10 @@
           const after = numberAfter(line, am.index + am[0].length, pat.key);
           if (after) {
             let v = after.value;
-            // sanity clamps so a mis-read doesn't produce absurd values
             if (pat.key === "calories" && v > 2000) v = v / 10;
             if (pat.key === "sodium_mg" && v < 5 && /salt/i.test(am[0])) v = v * 400; // salt(g)→sodium(mg) rough
             // abstain on physically impossible values (OCR/join artifacts)
-            const GRAM = ["total_fat_g", "total_carbs_g", "sugars_g", "protein_g"];
-            if (GRAM.includes(pat.key) && v > 200) break;          // no per-serving macro is 200g+
+            if (GRAM.includes(pat.key) && v > 200) break;
             if (pat.key === "sodium_mg" && v > 5000) break;
             if (pat.key === "calories" && v > 2000) break;
             out[pat.key] = roundField(pat.key, v);

@@ -198,6 +198,20 @@ table.lb tbody tr:hover { background: rgba(255,255,255,.018); }
 .lb-loading { text-align: center; color: var(--txt-faint); padding: 28px; }
 .lb-note { color: var(--txt-faint); font-size: .84rem; margin-top: 14px; max-width: 70em; }
 
+/* ---------- per-field F1 breakdown ---------- */
+.breakdown { margin-top: 30px; background: linear-gradient(180deg, var(--panel), var(--bg-2)); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
+.breakdown-title { font-size: 1.05rem; letter-spacing: -.01em; }
+.bd-sys { color: var(--txt-faint); font-family: var(--mono); font-size: .82rem; font-weight: 400; }
+.breakdown-sub { color: var(--txt-dim); font-size: .9rem; margin: 6px 0 18px; }
+.breakdown-sub strong { color: var(--acc); font-family: var(--mono); }
+.bars { display: flex; flex-direction: column; gap: 11px; }
+.bar-row { display: grid; grid-template-columns: 120px 1fr 46px; align-items: center; gap: 14px; }
+.bar-label { font-size: .88rem; color: var(--txt-dim); }
+.bar-track { height: 11px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; }
+.bar-fill { display: block; height: 100%; border-radius: 99px; transition: width .8s cubic-bezier(.2,.8,.2,1); }
+.bar-val { font-family: var(--mono); font-size: .82rem; color: var(--txt); text-align: right; }
+@media (max-width: 560px) { .bar-row { grid-template-columns: 92px 1fr 40px; gap: 9px; } }
+
 /* ---------- pipeline ---------- */
 .pipeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .pipe-step { background: linear-gradient(180deg, var(--panel), var(--bg-2)); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; position: relative; }

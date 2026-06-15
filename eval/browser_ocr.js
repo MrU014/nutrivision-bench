@@ -38,25 +38,13 @@ const path = require("path");
   await page.setContent("<!doctype html><html><body></body></html>");
   await page.addScriptTag({ url: "https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" });
   await page.addScriptTag({ path: path.join(repoRoot, "js", "schema.js") });
+  await page.addScriptTag({ path: path.join(repoRoot, "js", "preprocess.js") });
   await page.addScriptTag({ path: path.join(repoRoot, "js", "parser.js") });
 
-  // create a reusable worker once (PSM 4 + 2x upscale, matching js/ocr.js)
+  // create a reusable worker once (PSM 4 + adaptive binarization, matching js/ocr.js)
   await page.evaluate(async () => {
     window.__worker = await Tesseract.createWorker("eng", 1);
     await window.__worker.setParameters({ tessedit_pageseg_mode: "4" });
-    window.__upscale = (url, f) => new Promise((res) => {
-      const img = new Image();
-      img.onload = () => {
-        const c = document.createElement("canvas");
-        c.width = img.width * f; c.height = img.height * f;
-        const x = c.getContext("2d");
-        x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height);
-        x.drawImage(img, 0, 0, c.width, c.height);
-        res(c.toDataURL("image/png"));
-      };
-      img.onerror = () => res(url);
-      img.src = url;
-    });
   });
 
   for (const item of manifest) {
@@ -64,8 +52,8 @@ const path = require("path");
       const buf = fs.readFileSync(item.path);
       const dataUrl = "data:image/png;base64," + buf.toString("base64");
       const out = await page.evaluate(async (url) => {
-        const big = await window.__upscale(url, 2);
         const t0 = performance.now();
+        const big = await window.NVPreprocess.binarize(url, 2);
         const { data } = await window.__worker.recognize(big);
         const ms = performance.now() - t0;
         const record = window.NVParser.parse(data.text || "");

@@ -28,6 +28,7 @@ def _number_after(line, idx, key):
     tail = re.sub(r"[_:=]+", " ", tail)
     tail = re.sub(r"(\d),(?=\d)", r"\1.", tail)
     if key == "calories":
+        tail = re.sub(r"[()\[\]{}]", "", tail)
         tail = re.sub(r"(\d)[ ]+(?=\d)", r"\1", tail)
     nums = re.findall(r"\d+(?:\.\d+)?", tail)
     if not nums:
@@ -57,8 +58,8 @@ def parse(text):
                 out["serving_size"] = v
                 break
 
-    # numeric fields
-    for line in lines:
+    # numeric fields (with next-line fallback when OCR wraps the value)
+    for i, line in enumerate(lines):
         for key, pats in ALIASES:
             if out[key] is not None:
                 continue
